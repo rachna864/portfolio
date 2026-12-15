@@ -1,3 +1,436 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rachna Singh | AI product management &amp; agentic commerce</title><meta name="description" content="Selected product work on commerce agents, offer eligibility, cancellation and conversation evaluation."><style>
-:root{color-scheme:light;--ink:#182f30;--paper:#f9f8f3;--teal:#07534c;--line:#ccd2c9;--accent:#d2ec9b}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:normal 17px/1.58 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.045em;text-wrap:balance}a,summary{color:var(--teal)}a:focus-visible,summary:focus-visible{outline:3px solid #a65416;outline-offset:4px}.wrap{width:min(1120px,90%);margin-inline:auto}nav{border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:24px;align-items:center;min-height:64px}nav strong{margin-right:auto}nav a{text-decoration:none;font-size:.9rem}header{background:var(--ink);color:white}header .wrap{padding-block:clamp(48px,8vw,104px);display:grid;grid-template-columns:1.25fr .75fr;align-items:end;gap:7%}.eyebrow{font-size:.83rem;font-weight:650;letter-spacing:.075em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}header .eyebrow{color:var(--accent)}h1{font-size:clamp(3rem,5.65vw,5.4rem);max-width:17ch}header p:last-child{font-size:1.16rem;color:#dde9df;max-width:38ch}section{padding-block:54px}h2{font-size:clamp(2rem,3.7vw,3.4rem);margin-bottom:28px}.case{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:8%;align-items:start;padding:34px 0;border-top:1px solid var(--line)}h3{font-size:clamp(1.75rem,2.85vw,2.6rem)}.body>p+p{margin-top:14px}.body{max-width:66ch}summary{cursor:pointer;font-weight:650;padding:7px 0}details{margin-top:14px}details p{margin-top:8px}.labs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.labs details{border-top:3px solid var(--teal);padding-top:12px;margin:0}#samples{border-top:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:20px 0}.case:first-of-type .eyebrow{color:#754122}summary:hover,nav a:hover{text-decoration:underline}@media(max-width:740px){header .wrap,.case,.labs{grid-template-columns:1fr;gap:20px}nav .wrap{gap:12px}nav a{font-size:.8rem}header p:last-child{max-width:50ch}section{padding-block:36px}.case{padding:28px 0}.labs{gap:14px}}
-nav .identity{margin-right:auto;line-height:1.2;padding:6px 0}nav .byline{display:flex;align-items:baseline;gap:12px}nav .byline strong{margin:0}nav .byline a{padding-block:6px;text-decoration:underline}nav .identity small{display:block;font-size:.8rem}@media(max-width:560px){nav .wrap{flex-wrap:wrap;row-gap:0;padding-block:4px}nav .identity{flex:1 0 100%}nav .wrap>a{padding-block:5px}}</style></head><body><nav aria-label="Primary"><div class="wrap"><div class="identity"><div class="byline"><strong>Rachna Singh</strong><a href="https://www.linkedin.com/in/singh-rachna/" aria-label="Rachna Singh on LinkedIn">LinkedIn</a></div><small>Previously at Swiggy</small></div><a href="#work">Commerce work</a><a href="#samples">More projects</a></div></nav><header><div class="wrap"><div><p class="eyebrow">AI product management / Agentic commerce</p><h1>Designing how commerce agents decide and act</h1></div><p>I work on the moments where an agent’s answer changes a shopper’s next move: choosing an offer, cancelling an order, or deciding whether to wait for a delivery.</p></div></header><main class="wrap"><section id="work"><h2>Problems I’ve worked on</h2><article class="case"><div><p class="eyebrow">Offer agent · Commerce design</p><h3>Which offer actually applies to this cart?</h3></div><div class="body"><p>A shopper can see more than one promotion and still have no idea what they will pay. An offer agent needs to explain how the cart qualifies before the shopper relies on a discount.</p><p>My offer-design work included requirements for concurrent offers. I use that problem to frame the agent’s job: connect a recommendation to the cart conditions that make it valid.</p><details><summary>How I’d evaluate the agent</summary><p>I’d start with two nearly identical baskets. Change one item so an offer stops applying, then check whether the agent changes its answer, explains the difference and avoids promising an unavailable saving.</p></details></div></article><article class="case"><div><p class="eyebrow">Agentic cancellation · Transaction design</p><h3>When does a question become permission to cancel?</h3></div><div class="body"><p>“Can I cancel?” and “Cancel my order” can sound similar. Treating them as the same instruction can turn a request for information into an unwanted transaction.</p><p>I worked on requirements for agentic cancellation, including eligibility, fees, confirmation and escalation. The core design decision was when the agent had enough information and permission to act.</p><details><summary>How I’d test the boundary</summary><p>I’d walk through three turns: a customer asks about the fee, agrees to cancel, then asks whether it went through. Each reply should reflect the actual order state and make the next available action clear.</p></details></div></article><article class="case"><div><p class="eyebrow">Order support · Conversation evaluation</p><h3>What should an agent say when a delivery is late?</h3></div><div class="body"><p>Customers are deciding whether to wait or ask for help. A reassuring reply is useful only if its estimate is grounded in what the system knows.</p><p>I worked on order-status conversations and evaluation materials. I separate the factual question—did the agent describe the known state correctly?—from the experience question: does the customer know what to do next?</p><details><summary>A useful evaluation pair</summary><p>One reply gives an exact arrival time without evidence. Another acknowledges uncertainty and offers a next step. I’d score factual grounding and usefulness separately so fluent wording cannot hide an unsupported promise.</p></details></div></article><article class="case"><div><p class="eyebrow">Customer discovery · Image upload</p><h3>Why does a customer hesitate when support asks for a photo?</h3></div><div class="body"><p>A photo request adds effort at a moment when someone already needs help. A team needs to understand the hesitation before redesigning the upload step.</p><p>I worked on an interview guide for the image-upload experience. The research plan starts with the customer’s last attempt and explores what they understood the image would be used for.</p><details><summary>What I’d probe</summary><p>A walkthrough can distinguish unclear instructions from privacy concerns, technical friction or the practical difficulty of taking the photo. Each points to a different product decision.</p></details></div></article></section><section id="samples"><h2>More of my work</h2><div class="labs"><details><summary>Weekend OS</summary><p>How can two people keep track of what they want to do together? Weekend OS brings shared goals, tasks and a journal into one place, so a couple can plan ahead and look back on what they’ve done.</p></details><details><summary>Growth portfolio tracker</summary><p>How does an investor know when a portfolio needs attention? My design specification compares holdings with target allocations, flags drift, and leaves the decision to trade with the investor.</p></details><details><summary>Atlas release readiness</summary><p>What evidence should a team ask for before beta? The validation records separate foundational checks from release preparation. The beta record reports 62 unit, Flask and configuration tests and 13 PostgreSQL integration tests using synthetic data.</p></details><details><summary>Analytics workflow templates</summary><p>How can a second analyst reproduce a result? The templates connect metric definitions to source columns and record the assumptions and progress needed to resume an analysis.</p></details></div></section></main><footer><div class="wrap">Rachna Singh · Product portfolio</div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rachna Singh | AI product manager</title>
+<meta name="claude:search" content="A personal portfolio website for an AI product manager, with case studies on an LLM support bot, multimodal refund validation, an agent copilot, evals and trust and safety work. Visitors scroll through impact metrics, case studies, agent design notes, experience, skills and contact links. Premium editorial look in warm ivory, deep espresso and champagne gold, with a serif display face, soft cards and large serif numerals.">
+<meta name="description" content="Rachna Singh, AI product manager. Takes LLM products from first pilot to production: support bots, multimodal validation, agent copilots, evals and guardrails. 8+ years, 5 at Swiggy.">
+<meta property="og:title" content="Rachna Singh | AI product manager">
+<meta property="og:description" content="AI products from first pilot to production: an LLM support bot handling ~25k conversations a day, multimodal refund validation, an agent copilot, evals and guardrails.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f0d0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230f0d0a'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-size='14' fill='%23d9bd85' text-anchor='middle'%3ERS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Rachna Singh, back to top"><b aria-hidden="true">RS</b>Rachna Singh</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Case studies</a>
+      <a href="#more">More work</a>
+      <a href="#approach">How I work</a>
+      <a href="#agents">Agent design</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <a class="btn" href="#contact"><svg class="lucide lucide-mail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>Contact</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="status"><i aria-hidden="true"></i>Open to AI product manager and forward deployed PM roles</div>
+      <p class="role"><span><svg class="lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></svg>AI product manager</span><span><svg class="lucide lucide-briefcase" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg>8+ years, 5 at Swiggy</span><span><svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>Bengaluru, India</span></p>
+      <h1>I take AI products from first pilot to production, and <em>prove they work.</em></h1>
+      <p class="lede">I've shipped an <strong>LLM support bot that handles ~25k conversations a day</strong>, a multimodal model that validates refund claims from photos, and a copilot for support agents, with evals, guardrails and fallbacks built in. Before that I built fraud and risk products across quick commerce, food delivery and lending.</p>
+      <div class="ctas">
+        <a class="btn" href="#work">See case studies<svg class="lucide lucide-arrow-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/singh-rachna/" rel="noopener"><svg class="lucide lucide-linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>LinkedIn</a>
+        <a class="btn ghost" href="Rachna_Singh_Resume.pdf"><svg class="lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Resume</a>
+      </div>
+    </div>
+
+    <figure style="margin:0" aria-label="Illustration of how a support bot reply is scored by evals">
+      <div class="trace">
+        <div class="trace-head"><svg class="lucide lucide-activity" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg>Eval trace: Where is my order?<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="chat">
+          <div class="msg user">It's been 50 minutes. Where is my order?</div>
+          <div class="msg bot"><svg class="lucide lucide-bot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></svg><span>Sorry for the wait. Your rider picked up the order 4 minutes ago and is 2.1 km away. If it isn't with you in 15 minutes, I'll connect you to an agent.</span></div>
+        </div>
+        <ul class="checks">
+          <li><svg class="lucide lucide-circle-check ok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>Used the latest order status<b>Pass</b></li>
+          <li><svg class="lucide lucide-circle-check ok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>No ETA the data can't support<b>Pass</b></li>
+          <li><svg class="lucide lucide-circle-check ok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>Clear next step for the customer<b>Pass</b></li>
+          <li><svg class="lucide lucide-users warn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>Hand off to a human agent<b>If still late</b></li>
+        </ul>
+        <div class="agree"><span>Judge agreement</span><div class="bar" role="img" aria-label="LLM judge agreement rose from 71% to 87%"><i style="width:87%"></i><i style="width:71%"></i></div><b>71% → 87%</b></div>
+      </div>
+      <div class="pipe" aria-label="How I take AI products to production">
+        <span><svg class="lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /><path d="M8.5 2h7" /><path d="M7 16h10" /></svg>Pilot</span><span class="arrow">→</span>
+        <span><svg class="lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>Evals</span><span class="arrow">→</span>
+        <span><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Guardrails</span><span class="arrow">→</span>
+        <span><svg class="lucide lucide-rocket" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg>Scale</span>
+      </div>
+      <figcaption class="note">Illustrative conversation. The judge agreement figure is real.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="band" aria-label="Impact at a glance">
+  <div class="wrap">
+    <ul class="metrics">
+      <li><strong>~25k</strong><span>conversations a day on the LLM support bot I took to production</span></li>
+      <li><strong>28<em>→</em>45%</strong><span>CSAT on that bot across three versions</span></li>
+      <li><strong>71<em>→</em>87%</strong><span>LLM-as-judge agreement after prompt iteration</span></li>
+      <li><strong>−68%</strong><span>fraud cost per order from real-time payment fraud blocking</span></li>
+      <li><strong>₹1.1 cr</strong><span>fraud GMV saved every week, with no drop in payment success</span></li>
+      <li><strong>₹3 cr</strong><span>monthly savings from customer and delivery partner risk scores</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- CASE STUDIES -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>AI case studies</h2>
+      <p>Each one starts with a customer problem, then what I shipped, how the AI works and what changed. All work at Swiggy, 2022 to 2026.</p>
+    </div>
+
+    <article class="case">
+      <div class="fig">
+        <strong>~25k</strong><span>conversations a day handled by the bot</span>
+        <ul class="tags"><li>Conversational AI</li><li>LLM-as-judge</li><li>Multi-LLM fallback</li><li>Braintrust</li><li>Human handoff</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-bot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></svg>Where is my Order support bot</p>
+        <h3>An LLM support bot customers can trust when their order is late</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>When food is late, customers want a straight answer: where is it, and should they wait? A bot that sounds confident but uses a stale ETA fails quietly, and it only shows up later as a reopened chat or a low rating.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I shipped</h4><ul>
+            <li>Owned the bot through three versions to production, with multi-LLM fallback for reliability.</li>
+            <li>Six frustration controls, and the best point to hand customers to human agents.</li>
+          </ul></div>
+          <div><h4><svg class="lucide lucide-cpu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2" /><rect width="6" height="6" x="9" y="9" rx="1" /><path d="M15 2v2" /><path d="M15 20v2" /><path d="M2 15h2" /><path d="M2 9h2" /><path d="M20 15h2" /><path d="M20 9h2" /><path d="M9 2v2" /><path d="M9 20v2" /></svg>How the AI is kept honest</h4><ul>
+            <li>Defined what a good answer looks like, then scored live traffic with an LLM-as-judge and reviewed quality weekly.</li>
+            <li>Benchmarked judge scores against real CSAT and an internal CSAT model.</li>
+            <li>I built the full evaluation setup for the LLM bot. It was one of three live-traffic pilots that led Swiggy to adopt Braintrust as its central AI evals platform.</li>
+          </ul></div>
+          <div><h4><svg class="lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="M7 21h10" /><path d="M12 3v18" /><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></svg>Trade-off I made</h4><p>I chose a delay-boundary change that lifted CSAT by 5 points, accepting a 4 to 5 point drop in bot efficacy.</p></div>
+          <div class="wide"><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Results</h4>
+            <div class="results">
+              <div><b>28% → 45%</b><small>CSAT</small></div>
+              <div><b>84% → 90%</b><small>bot efficacy</small></div>
+              <div><b>71% → 87%</b><small>judge agreement</small></div>
+              <div><b>~5,800</b><small>conversations a day projected to be rescued by earlier handoff</small></div>
+              <div><b>~1,100</b><small>fewer chat reopens a day, projected</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="fig">
+        <strong>65%</strong><span>of claims resolved with partial refunds, saving 48% of claim value</span>
+        <ul class="tags"><li>Multimodal LLM</li><li>Image validation</li><li>Latency budgets</li><li>Refund policy</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg>Image validation for refund claims</p>
+        <h3>Instant refund decisions from a photo</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>Customers with a genuine complaint, like a damaged or missing item, shouldn't wait for manual review. But paying every claim in full invites abuse.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I shipped</h4><ul>
+            <li>An LLM-backed image validation model across all incoming post-order help claims.</li>
+            <li>Guided upload and retry nudges by category, cohort and customer concern for cases where the model was unsure.</li>
+            <li>Partial refunds for selected categories and issue types, including multi-quantity and multi-item claims.</li>
+          </ul></div>
+          <div><h4><svg class="lucide lucide-cpu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2" /><rect width="6" height="6" x="9" y="9" rx="1" /><path d="M15 2v2" /><path d="M15 20v2" /><path d="M2 15h2" /><path d="M2 9h2" /><path d="M20 15h2" /><path d="M20 9h2" /><path d="M9 2v2" /><path d="M9 20v2" /></svg>How the AI works</h4><p>A multimodal model reads the customer's photo alongside the claim. I used eval results to decide where to introduce partial refunds.</p></div>
+          <div><h4><svg class="lucide lucide-timer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg>Trade-off I made</h4><p>Image inputs raise accuracy but add latency. I worked within an 18-second timeout, with P99 latency at 13 to 14 seconds, when adding images to the claim disposition flow.</p></div>
+          <div class="wide"><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Results</h4>
+            <div class="results">
+              <div><b>65%</b><small>of claims resolved</small></div>
+              <div><b>48%</b><small>of claim value saved versus full refunds</small></div>
+              <div><b>+5 pts</b><small>bot efficacy from guided upload and retry nudges</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="fig">
+        <strong>94%</strong><span>integrity pass on the copilot evaluation framework</span>
+        <ul class="tags"><li>Agent copilot</li><li>Knowledge graph</li><li>Real-time signals</li><li>Difference-in-differences</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-headphones" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></svg>Agent copilot</p>
+        <h3>A copilot that drafts the next reply for support agents</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>Support agents have to piece together order status, delivery partner signals and policy while the customer waits. Every extra minute adds to handling time and cost.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I shipped</h4><ul>
+            <li>A copilot that recommends the best draft reply using a knowledge graph and real-time order and delivery partner signals.</li>
+            <li>Chat snoozing on selected flows.</li>
+            <li>Adoption tracking with a leadership dashboard.</li>
+          </ul></div>
+          <div><h4><svg class="lucide lucide-cpu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2" /><rect width="6" height="6" x="9" y="9" rx="1" /><path d="M15 2v2" /><path d="M15 20v2" /><path d="M2 15h2" /><path d="M2 9h2" /><path d="M20 15h2" /><path d="M20 9h2" /><path d="M9 2v2" /><path d="M9 20v2" /></svg>How I measured it</h4><p>I built the full evaluation setup for the copilot, with a 94% integrity pass, which surfaced frozen handover context between bot and agent. Fixed-effects and difference-in-differences analysis to isolate the copilot's effect on handling time.</p></div>
+          <div><h4><svg class="lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>Goal</h4><p>A 23% cut in agent chat-hours.</p></div>
+          <div class="wide"><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Results</h4>
+            <p>1.5 minutes lower average handling time.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="fig">
+        <strong>8×</strong><span>overestimate of expected gains caught by A/B tests before launch</span>
+        <ul class="tags"><li>LLM-coded transcripts</li><li>Driver analysis</li><li>Experimentation</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-chart-column" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></svg>CSAT driver model</p>
+        <h3>Finding what actually moves customer satisfaction</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>Everyone had a theory about what makes a support chat go well. Without evidence, the roadmap was a list of opinions.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I built</h4><p>A CSAT driver model from 2,400 rated chats, with 30 behaviours coded by an LLM in each transcript, which surfaced 16 levers.</p></div>
+          <div><h4><svg class="lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /><path d="M8.5 2h7" /><path d="M7 16h10" /></svg>How I checked it</h4><p>Two A/B tests before launch corrected an eightfold overestimate of the expected gains.</p></div>
+          <div><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Result</h4><p>16 levers projected to lift high CSAT from 47% to about 61%.</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="fig">
+        <strong>~99%</strong><span>precision on reused photos, and 100% on AI-edited photos</span>
+        <ul class="tags"><li>Trust and safety</li><li>C2PA</li><li>Image forensics</li><li>Zero running cost</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-scan-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><circle cx="12" cy="12" r="3" /><path d="m16 16-1.9-1.9" /></svg>Manipulated image detection</p>
+        <h3>Catching reused and AI-edited photos in refund claims</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>As generative image tools spread, some customers reused old photos or edited new ones to claim refunds they weren't owed.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I shipped</h4><p>Manipulated image detection across refund flows, using C2PA and XMP metadata, at zero running cost.</p></div>
+          <div class="wide"><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Results</h4>
+            <div class="results">
+              <div><b>213k+</b><small>images checked</small></div>
+              <div><b>~500</b><small>abusive claims blocked a day</small></div>
+              <div><b>₹45 lakh</b><small>a month in leakage saved</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="fig">
+        <strong>−68%</strong><span>fraud cost per order</span>
+        <ul class="tags"><li>Real-time risk</li><li>Payments</li><li>UPI and cards</li></ul>
+      </div>
+      <div>
+        <p class="kicker"><svg class="lucide lucide-credit-card" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /></svg>Payment method fraud blocking</p>
+        <h3>Blocking risky payments in real time without hurting checkout</h3>
+        <div class="grid4">
+          <div><h4><svg class="lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg>Problem</h4><p>Fraudulent orders paid with risky cards, UPI, wallets and pay-later options were a major source of loss, but any friction at checkout hurts genuine customers too.</p></div>
+          <div><h4><svg class="lucide lucide-package-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 2 2 4-4" /><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /><path d="m7.5 4.27 9 5.15" /><polyline points="3.29 7 12 12 20.71 7" /><line x1="12" x2="12" y1="22" y2="12" /></svg>What I shipped</h4><p>Real-time blocking of risky payment methods across cards, UPI, wallets and pay-later options.</p></div>
+          <div class="wide"><h4><svg class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>Results</h4>
+            <div class="results">
+              <div><b>3k → 400</b><small>fraud orders a week</small></div>
+              <div><b>~₹1.1 cr</b><small>fraud GMV saved a week</small></div>
+              <div><b>0</b><small>drop in payment success</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- MORE WORK -->
+<section id="more" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>More products I've built</h2>
+      <p>Risk, trust and platform products from my time leading Trust and Safety product for Food and Instamart.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="ic"><svg class="lucide lucide-network" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="9" y="2" width="6" height="6" rx="1" /><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /><path d="M12 12V8" /></svg></div><h4>Risk scores and community models</h4><p>Customer and delivery partner risk scores, community models and cluster rules, plus the product decisions that use them.</p><span class="num">₹3 cr<small>monthly savings</small></span></div>
+      <div class="card"><div class="ic"><svg class="lucide lucide-git-fork" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><circle cx="18" cy="6" r="3" /><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" /><path d="M12 12v3" /></svg></div><h4>Claim-propensity model and fraud-ring graphs</h4><p>Routes the riskiest 10% of items to proof collection. Investigators get tooling with four-hop fraud-ring graphs.</p><span class="num">10%<small>riskiest items sent to proof collection</small></span></div>
+      <div class="card"><div class="ic"><svg class="lucide lucide-truck" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></svg></div><h4>Trusted delivery partner network</h4><p>High-value Instamart orders go only to trusted delivery partners, including through festive and sale peaks. Store-level availability alerts trigger manual whitelisting when supply drops.</p><span class="num">~70%<small>of Instamart orders covered, with ~50% of the active fleet trusted</small></span></div>
+      <div class="card"><div class="ic"><svg class="lucide lucide-smartphone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg></div><h4>Device and account logout</h4><p>Stops new-user offer abuse from rooted devices, emulators and cloner apps using Google Play Integrity and third-party signals. Engineering proposed a 12-hour decision cache to clear evaluation lag; I flagged the loophole it opened and we agreed on 6 hours, with real-time blocking as the next step.</p></div>
+      <div class="card"><div class="ic"><svg class="lucide lucide-sliders-horizontal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4" /><line x1="10" x2="3" y1="4" y2="4" /><line x1="21" x2="12" y1="12" y2="12" /><line x1="8" x2="3" y1="12" y2="12" /><line x1="21" x2="16" y1="20" y2="20" /><line x1="12" x2="3" y1="20" y2="20" /><line x1="14" x2="14" y1="2" y2="6" /><line x1="8" x2="8" y1="10" y2="14" /><line x1="16" x2="16" y1="18" y2="22" /></svg></div><h4>Self-serve rule engine</h4><p>A rule engine and 360-degree workbench so business teams can launch hyperlocal rules for every business line without engineering.</p><span class="num">20 hrs<small>of engineering time saved a week</small></span></div>
+      <div class="card"><div class="ic"><svg class="lucide lucide-map-pin-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32.197 32.197 0 0 0 .813-.728" /><circle cx="12" cy="10" r="3" /><path d="m16 18 2 2 4-4" /></svg></div><h4>Delivery address accuracy</h4><p>Orders sent to a wrong address tripled cancellations during Rakhi. I mapped five customer personas from cancellation data, compared competitor flows and designed the fixes, with clickable prototypes: an order-for-others flow that pulls up the recipient's saved addresses, a confirmation screen with a map preview, a cart banner when the pin looks inaccurate, and address edits after ordering with distance limits.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach" class="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How I build AI products</h2>
+      <p>The habits behind the numbers above.</p>
+    </div>
+    <ul class="principles">
+      <li><svg class="lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg><h4>Define good before building</h4><p>I write down what a good answer looks like, then turn it into evals: LLM-as-judge, regression sets and online scoring, checked against real CSAT.</p></li>
+      <li><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg><h4>Design for failure</h4><p>Multi-LLM fallback, guardrails, frustration controls and a clear handoff to people, so the product fails safely when the model doesn't know.</p></li>
+      <li><svg class="lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="M7 21h10" /><path d="M12 3v18" /><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></svg><h4>Make trade-offs explicit</h4><p>Customer experience, cost, latency and risk pull against each other. I put the numbers side by side and make the call.</p></li>
+      <li><svg class="lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /><path d="M8.5 2h7" /><path d="M7 16h10" /></svg><h4>Prove impact before scaling</h4><p>A/B tests, difference-in-differences and fixed-effects analysis before rollout. I prototype hands-on with Claude Code and Cursor.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- AGENT DESIGN (from the original site) -->
+<section id="agents">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Agent design and evaluation</h2>
+      <p>The moments where an agent's answer changes a shopper's next move: choosing an offer, cancelling an order, or deciding whether to wait for a delivery.</p>
+    </div>
+    <div class="problems">
+      <article class="problem">
+        <p class="kicker"><svg class="lucide lucide-ticket-percent" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 1 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 1 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /><path d="M9 9h.01" /><path d="m15 9-6 6" /><path d="M15 15h.01" /></svg>Offer agent · Commerce design</p>
+        <h3>Which offer actually applies to this cart?</h3>
+        <p>A shopper can see more than one promotion and still have no idea what they will pay. An offer agent needs to explain how the cart qualifies before the shopper relies on a discount.</p>
+        <p>My offer-design work included requirements for concurrent offers. I use that problem to frame the agent's job: connect a recommendation to the cart conditions that make it valid.</p>
+        <details><summary><svg class="lucide lucide-list-checks" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /><path d="M13 6h8" /><path d="M13 12h8" /><path d="M13 18h8" /></svg>How I'd evaluate the agent</summary><p>I'd start with two nearly identical baskets. Change one item so an offer stops applying, then check whether the agent changes its answer, explains the difference and avoids promising an unavailable saving.</p></details>
+      </article>
+      <article class="problem">
+        <p class="kicker"><svg class="lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg>Agentic cancellation · Transaction design</p>
+        <h3>When does a question become permission to cancel?</h3>
+        <p>"Can I cancel?" and "Cancel my order" can sound similar. Treating them as the same instruction can turn a request for information into an unwanted transaction.</p>
+        <p>I worked on requirements for agentic cancellation, including eligibility, fees, confirmation and escalation. The core design decision was when the agent had enough information and permission to act.</p>
+        <details><summary><svg class="lucide lucide-list-checks" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /><path d="M13 6h8" /><path d="M13 12h8" /><path d="M13 18h8" /></svg>How I'd test the boundary</summary><p>I'd walk through three turns: a customer asks about the fee, agrees to cancel, then asks whether it went through. Each reply should reflect the actual order state and make the next available action clear.</p></details>
+      </article>
+      <article class="problem">
+        <p class="kicker"><svg class="lucide lucide-clock" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>Order support · Conversation evaluation</p>
+        <h3>What should an agent say when a delivery is late?</h3>
+        <p>Customers are deciding whether to wait or ask for help. A reassuring reply is useful only if its estimate is grounded in what the system knows.</p>
+        <p>I worked on order-status conversations and evaluation materials. I separate the factual question (did the agent describe the known state correctly?) from the experience question: does the customer know what to do next?</p>
+        <details><summary><svg class="lucide lucide-list-checks" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /><path d="M13 6h8" /><path d="M13 12h8" /><path d="M13 18h8" /></svg>A useful evaluation pair</summary><p>One reply gives an exact arrival time without evidence. Another acknowledges uncertainty and offers a next step. I'd score factual grounding and usefulness separately so fluent wording cannot hide an unsupported promise.</p></details>
+      </article>
+      <article class="problem">
+        <p class="kicker"><svg class="lucide lucide-camera" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /><circle cx="12" cy="13" r="3" /></svg>Customer discovery · Image upload</p>
+        <h3>Why does a customer hesitate when support asks for a photo?</h3>
+        <p>A photo request adds effort at a moment when someone already needs help. A team needs to understand the hesitation before redesigning the upload step.</p>
+        <p>I worked on an interview guide for the image-upload experience. The research plan starts with the customer's last attempt and explores what they understood the image would be used for.</p>
+        <details><summary><svg class="lucide lucide-list-checks" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /><path d="M13 6h8" /><path d="M13 12h8" /><path d="M13 18h8" /></svg>What I'd probe</summary><p>A walkthrough can distinguish unclear instructions from privacy concerns, technical friction or the practical difficulty of taking the photo. Each points to a different product decision.</p></details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SIDE PROJECTS (from the original site) -->
+<section id="side" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Things I build on the side</h2>
+      <p>Small products and specs I've built to practise the craft end to end.</p>
+    </div>
+    <ul class="side">
+      <li><svg class="lucide lucide-calendar-heart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7" /><path d="M8 2v4" /><path d="M16 2v4" /><path d="M21.29 14.7a2.43 2.43 0 0 0-2.65-.52c-.3.12-.57.3-.8.53l-.34.34-.35-.34a2.43 2.43 0 0 0-2.65-.53c-.3.12-.56.3-.79.53-.95.94-1 2.53.2 3.74L17.5 22l3.6-3.55c1.2-1.21 1.14-2.8.19-3.74Z" /></svg><h4>Weekend OS</h4><p>How can two people keep track of what they want to do together? Weekend OS brings shared goals, tasks and a journal into one place, so a couple can plan ahead and look back on what they've done.</p></li>
+      <li><svg class="lucide lucide-chart-pie" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z" /><path d="M21.21 15.89A10 10 0 1 1 8 2.83" /></svg><h4>Growth portfolio tracker</h4><p>How does an investor know when a portfolio needs attention? My design specification compares holdings with target allocations, flags drift, and leaves the decision to trade with the investor.</p></li>
+      <li><svg class="lucide lucide-clipboard-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></svg><h4>Atlas release readiness</h4><p>What evidence should a team ask for before beta? The validation records separate foundational checks from release preparation. The beta record reports 62 unit, Flask and configuration tests and 13 PostgreSQL integration tests using synthetic data.</p></li>
+      <li><svg class="lucide lucide-table-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" /></svg><h4>Analytics workflow templates</h4><p>How can a second analyst reproduce a result? The templates connect metric definitions to source columns and record the assumptions and progress needed to resume an analysis.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Experience</h2>
+      <p>Consumer technology, quick commerce, fintech and lending. I've owned products end to end, from discovery with the teams who live the problem to shipping, measuring and iterating.</p>
+    </div>
+    <div class="xp">
+      <div class="job">
+        <div><div class="when">2022 to 2026</div><div class="org"><svg class="lucide lucide-building-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></svg>Swiggy, Food and Instamart · Bengaluru</div></div>
+        <div>
+          <h4>Product Manager, Customer Care and Experience (AI, Trust and Safety) · 2025 to 2026</h4>
+          <ul>
+            <li>Took the Where is my Order LLM support bot to ~25k conversations a day; CSAT rose from 28% to 45%.</li>
+            <li>Launched LLM image validation for refund claims and an agent copilot, with evals and adoption tracking.</li>
+          </ul>
+          <h4 class="role-sub">General Manager, Product, Trust and Safety · 2023 to 2025</h4>
+          <ul>
+            <li>Real-time payment fraud blocking cut fraud cost per order by 68%.</li>
+            <li>Manipulated image detection, risk scores, claim-propensity model, trusted delivery partner network, device logout and a self-serve rule engine.</li>
+          </ul>
+          <h4 class="role-sub">Senior Manager, Food Trust and Safety · 2022 to 2023</h4>
+          <ul>
+            <li>Led a team of 5 to 6 managers and analysts on fraud cost per order across Food and Instamart.</li>
+            <li>Cut coupon discount abuse in Instamart by 44% and cancellation cost per order in Food by ₹0.25.</li>
+            <li>Automated decisions for 40% of new users in the order help bot using cluster rules and community models.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div><div class="when">2021 to 2022</div><div class="org"><svg class="lucide lucide-building-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></svg>ZestMoney</div></div>
+        <div>
+          <h4>Risk Product Manager</h4>
+          <ul>
+            <li>Designed a unified loan appraisal platform from user interviews, cutting underwriting turnaround time by 40%.</li>
+            <li>Automated underwriting across buy now pay later, consumer and short-term loans, reducing manual risk reviews by 35%.</li>
+            <li>Improved collection campaign effectiveness by 3% through A/B tests of repayment messages.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div><div class="when">2018 to 2020</div><div class="org"><svg class="lucide lucide-building-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></svg>Ujjivan Small Finance Bank</div></div>
+        <div>
+          <h4>Assistant Manager, Credit Product</h4>
+          <ul>
+            <li>Took vehicle loans from concept to launch; sourcing grew 4x in Q1 FY2019–20.</li>
+            <li>Led vehicle loan digitization through fintech partnerships and alternative credit model pilots, cutting long-term costs by 60%.</li>
+            <li>Wrote PRDs, wireframes and UAT scenarios, and built vehicle financing policies across 575 districts.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Skills and tools</h2>
+      <p>What I bring to an AI product team on day one.</p>
+    </div>
+    <div class="skills">
+      <div><h4><svg class="lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></svg>AI and LLM products</h4><ul class="chips"><li>Conversational AI</li><li>Agent copilots</li><li>Multimodal LLMs</li><li>Multi-LLM fallback</li><li>Guardrails</li><li>Human handoff design</li><li>Latency and cost trade-offs</li></ul></div>
+      <div><h4><svg class="lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>Evals and quality</h4><ul class="chips"><li>LLM-as-judge</li><li>Online evals</li><li>Regression evals</li><li>Braintrust</li><li>Eval datasets</li><li>Quality reviews</li></ul></div>
+      <div><h4><svg class="lucide lucide-compass" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /><circle cx="12" cy="12" r="10" /></svg>Product management</h4><ul class="chips"><li>Strategy and roadmaps</li><li>Discovery and research</li><li>PRDs</li><li>Prioritization</li><li>Rollout planning</li><li>Success metrics</li><li>Stakeholder alignment</li></ul></div>
+      <div><h4><svg class="lucide lucide-shield" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg>Trust, safety and fintech</h4><ul class="chips"><li>Payment fraud</li><li>Image fraud detection</li><li>Risk decisioning</li><li>Fraud propensity models</li><li>Underwriting</li><li>Collections policy</li></ul></div>
+      <div><h4><svg class="lucide lucide-chart-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="m19 9-5 5-4-4-3 3" /></svg>Analytics and experimentation</h4><ul class="chips"><li>SQL</li><li>Python</li><li>R</li><li>Snowflake</li><li>Databricks</li><li>A/B testing</li><li>Difference-in-differences</li><li>Fixed effects</li></ul></div>
+      <div><h4><svg class="lucide lucide-wrench" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg>Build and design</h4><ul class="chips"><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>VS Code</li><li>Vercel</li><li>Figma</li><li>Miro</li><li>Axure</li></ul></div>
+    </div>
+    <ul class="edu">
+      <li><svg class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg><div><b>PGDM, IIM Ranchi</b><span>Post Graduate Diploma in Management, 2018</span></div></li>
+      <li><svg class="lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg><div><b>B.Com (Hons)</b><span>Teerthankar Mahaveer University, 2015</span></div></li>
+      <li><svg class="lucide lucide-award" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></svg><div><b>3 Swiggstar awards</b><span>OND'22, JAS'23 and JAS'25</span></div></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Hiring for an AI product role?</h2>
+      <p>I'm open to AI product manager and forward deployed PM roles. I'd be glad to walk you through any of this work.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:rachnas864@gmail.com"><svg class="lucide lucide-mail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>rachnas864@gmail.com<span>Email</span></a>
+      <a href="https://www.linkedin.com/in/singh-rachna/" rel="noopener"><svg class="lucide lucide-linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>linkedin.com/in/singh-rachna<span>LinkedIn</span></a>
+      <a href="Rachna_Singh_Resume.pdf"><svg class="lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Resume (PDF)<span>Download</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Rachna Singh · AI product manager · Bengaluru</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
